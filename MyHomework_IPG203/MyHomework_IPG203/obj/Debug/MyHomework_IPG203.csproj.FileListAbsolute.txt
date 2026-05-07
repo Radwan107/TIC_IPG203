@@ -1,0 +1,7 @@
+C:\Users\syrian technology\Desktop\S25 وظايف\نسخ وظايف\IPG203\السوال الاول فقط\MyHomework_IPG203\MyHomework_IPG203\bin\Debug\MyHomework_IPG203.exe.config
+C:\Users\syrian technology\Desktop\S25 وظايف\نسخ وظايف\IPG203\السوال الاول فقط\MyHomework_IPG203\MyHomework_IPG203\bin\Debug\MyHomework_IPG203.exe
+C:\Users\syrian technology\Desktop\S25 وظايف\نسخ وظايف\IPG203\السوال الاول فقط\MyHomework_IPG203\MyHomework_IPG203\bin\Debug\MyHomework_IPG203.pdb
+C:\Users\syrian technology\Desktop\S25 وظايف\نسخ وظايف\IPG203\السوال الاول فقط\MyHomework_IPG203\MyHomework_IPG203\obj\Debug\MyHomework_IPG203.csproj.AssemblyReference.cache
+C:\Users\syrian technology\Desktop\S25 وظايف\نسخ وظايف\IPG203\السوال الاول فقط\MyHomework_IPG203\MyHomework_IPG203\obj\Debug\MyHomework_IPG203.csproj.CoreCompileInputs.cache
+C:\Users\syrian technology\Desktop\S25 وظايف\نسخ وظايف\IPG203\السوال الاول فقط\MyHomework_IPG203\MyHomework_IPG203\obj\Debug\MyHomework_IPG203.exe
+C:\Users\syrian technology\Desktop\S25 وظايف\نسخ وظايف\IPG203\السوال الاول فقط\MyHomework_IPG203\MyHomework_IPG203\obj\Debug\MyHomework_IPG203.pdb
